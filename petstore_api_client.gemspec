@@ -41,7 +41,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "activesupport", ">= 6.0", "< 9.0"
   spec.add_dependency "faraday", "~> 2.0"
   spec.add_dependency "faraday-retry", "~> 2.0"
-  spec.add_dependency "oauth2", "~> 2.0"
+  spec.add_dependency "oauth2", "~> 2.0", ">= 2.1.0"
 
   # Development dependencies
   spec.add_development_dependency "rake", "~> 13.0"
